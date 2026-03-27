@@ -1,0 +1,27 @@
+.container {
+  width: 700px;
+  margin: 0 auto;
+  background-color: none;
+  padding: 40px;
+  }
+
+/* For screens smaller than 960px (Tablets) */
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+/* For screens smaller than 720px (Small tablets / Large phones) */
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+/* For screens smaller than 540px (Mobile phones) */
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
